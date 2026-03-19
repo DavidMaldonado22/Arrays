@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ArreglosVectoriales/ArreglosVectoriales.csproj" />
+  <Project Path="ArreglosVectorialesNoReutilizacion/ArreglosVectorialesNoReutilizacion.csproj" Id="29223dba-9f90-43d8-b875-cd2318a7bbf3" />
+  <Project Path="Listas/Listas.csproj" Id="818ea7b1-3984-4588-bcaf-5518eaa952cb" />
+  <Project Path="ListasReutilizacion/ListasReutilizacion.csproj" Id="136d37b9-5531-4d5e-beb3-25a41db0fc1b" />
+</Solution>
